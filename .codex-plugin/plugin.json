@@ -1,0 +1,50 @@
+{
+  "name": "google-stitch",
+  "version": "0.1.0",
+  "description": "Project-aware Codex plugin for drafting and refining Google Stitch UI prompts.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "https://stitch.withgoogle.com/",
+  "repository": "[TODO: https://github.com/author/google-stitch-plugin]",
+  "license": "[TODO: MIT]",
+  "keywords": [
+    "stitch",
+    "google",
+    "design",
+    "ui",
+    "medirelay"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "Google Stitch",
+    "shortDescription": "Draft better Stitch prompts from real product screens.",
+    "longDescription": "A reusable Codex plugin for Google Stitch workflows. It helps turn real project files, flows, and product constraints into stronger Stitch prompts, alternates, refinements, and implementation handoff notes.",
+    "developerName": "[TODO: Your Name or Team]",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://stitch.withgoogle.com/",
+    "privacyPolicyURL": "https://policies.google.com/privacy",
+    "termsOfServiceURL": "https://policies.google.com/terms",
+    "defaultPrompt": [
+      "Create a Stitch prompt for the MediRelay receiver handoff screen.",
+      "Turn my React page into a cleaner Stitch redesign brief.",
+      "Create a mobile Stitch prompt from a QR workflow."
+    ],
+    "brandColor": "#1A73E8",
+    "composerIcon": "[TODO: ./assets/icon.png]",
+    "logo": "[TODO: ./assets/logo.png]",
+    "screenshots": [
+      "[TODO: ./assets/screenshot1.png]",
+      "[TODO: ./assets/screenshot2.png]",
+      "[TODO: ./assets/screenshot3.png]"
+    ]
+  }
+}
